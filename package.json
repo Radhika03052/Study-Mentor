@@ -1,0 +1,19 @@
+{
+  "name": "cintrack-study-planner",
+  "version": "1.0.0",
+  "description": "Premium glassmorphic Study Planner Single Page App with Todo list, Pomodoro timer, Flashcards, and Quizzes.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve ."
+  },
+  "keywords": [
+    "study",
+    "planner",
+    "pomodoro",
+    "flashcard",
+    "quiz"
+  ],
+  "author": "CinTrack",
+  "license": "ISC"
+}
